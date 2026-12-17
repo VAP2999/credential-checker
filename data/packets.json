@@ -1,0 +1,2445 @@
+[
+ {
+  "packet_id": "PKT-000",
+  "problem": "none",
+  "start": "2027-02-23",
+  "end": "2027-05-25",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Gra??\nLicense Number: RN782554\nIssue Date: 2025-10-13\nExpires: 2027-12-16\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Grace Evans",
+     "license_number": "RN782554",
+     "issuing_state": "MA",
+     "issue_date": "2025-10-13",
+     "expiration_date": "2027-12-16"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Grace Evans\nIssued: 2026-11-11\nExpires: 2028-11-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Grace Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-11-11",
+     "expiration_date": "2028-11-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Grace Evans\nCollection Date: 2026-12-07\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Grace Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-07"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-001",
+  "problem": "bls_expires_during",
+  "start": "2027-02-01",
+  "end": "2027-05-03",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Hannah Brooks\nLicense No: RN148845\nIssued: 2025-03-31\nExpires: 2028-01-14",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Hannah Brooks",
+     "license_number": "RN148845",
+     "issuing_state": "MA",
+     "issue_date": "2025-03-31",
+     "expiration_date": "2028-01-14"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Hannah Brooks\nIssued: 2025-03-03\nExpires: 2027-02-28",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Hannah Brooks",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-03-03",
+     "expiration_date": "2027-02-28"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Hannah Brooks\nCollection Date: 2026-11-30\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Hannah Brooks",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-11-30"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-002",
+  "problem": "tb_skin",
+  "start": "2027-02-20",
+  "end": "2027-05-22",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Daniel Garcia\nLicense Number: RN202163\nIssue Date: September 10, 2025\nExpirati0n Date: January 28, 2029\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Daniel Garcia",
+     "license_number": "RN202163",
+     "issuing_state": "MA",
+     "issue_date": "2025-09-10",
+     "expiration_date": "2029-01-28"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nPatient Name: Daniel Garcia\nDate Issued: 2026-11-21\nExpires: 11/30/2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Daniel Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-11-21",
+     "expiration_date": "2028-11-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: Tuberculin Skin Test (Mantoux / PPD)\nHolder: Daniel Garcia\nTest Date: Jan 15, 2027\nResult: NEGATIVE (0 mm induration)",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Daniel Garcia",
+     "tb_type": "skin",
+     "tb_result": "negative",
+     "test_date": "2027-01-15"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-003",
+  "problem": "none",
+  "start": "2027-03-27",
+  "end": "2027-06-26",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: James Jensen\nLicense No: RN706020\nIssued: 2023-08-23\nExpires: 2029-08-27",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "James Jensen",
+     "license_number": "RN706020",
+     "issuing_state": "MA",
+     "issue_date": "2023-08-23",
+     "expiration_date": "2029-08-27"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: James Jensen\nIssue Date: 2026-05-10\nExp.: 2028-05-31\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "James Jensen",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-05-10",
+     "expiration_date": "2028-05-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: James Jensen\nCollection Date: 2027-01-27\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "James Jensen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-27"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-004",
+  "problem": "none",
+  "start": "2027-02-08",
+  "end": "2027-05-10",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Luis Reyes\nLicense No: RN840710\nIssue Date: 09/07/2823\nValid Through: April 19, 2028\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Luis Reyes",
+     "license_number": "RN840710",
+     "issuing_state": "MA",
+     "issue_date": "2023-09-07",
+     "expiration_date": "2028-04-19"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Luis Reyes\nIssued: 2026-01-07\nExpires: 2028-01-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Luis Reyes",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-01-07",
+     "expiration_date": "2028-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Luis Reyes\nCollection Date: 2026-12-12\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Luis Reyes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-12"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-005",
+  "problem": "none",
+  "start": "2027-04-29",
+  "end": "2027-07-29",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: James Okafor\nLicense No: RN917857\nIssued: 2024-01-12\nExpires: 2028-12-22",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "James Okafor",
+     "license_number": "RN917857",
+     "issuing_state": "MA",
+     "issue_date": "2024-01-12",
+     "expiration_date": "2028-12-22"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: James Okafor\nlssued: 02/16/2026\nRecommended Renewal: 02/2028\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "James Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-02-16",
+     "expiration_date": "2028-02-29"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nLicensee: James Okafor\nCollection Date: February 27, 2027\nResult: NEGATIVE\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "James Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-27"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-006",
+  "problem": "wrong_state",
+  "start": "2027-03-06",
+  "end": "2027-06-05",
+  "documents": [
+   {
+    "text": "NEW YORK BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Mei Patel\nLicense No: RN427000\nIssued: 2025-08-08\nExpires: 2028-09-06",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Mei Patel",
+     "license_number": "RN427000",
+     "issuing_state": "NY",
+     "issue_date": "2025-08-08",
+     "expiration_date": "2028-09-06"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Mei Patel\nIssued: September 10, 2026\nRecommended Renewal: 09/2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Mei Patel",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-09-10",
+     "expiration_date": "2028-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Mei Patel\nCollection Date: 2027-02-11\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Mei Patel",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-11"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-007",
+  "problem": "tb_old",
+  "start": "2027-04-12",
+  "end": "2027-07-12",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Kevin Lopez\nLicense No: RN333615\nIssued: 2023-03-14\nExpires: 2028-09-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Kevin Lopez",
+     "license_number": "RN333615",
+     "issuing_state": "MA",
+     "issue_date": "2023-03-14",
+     "expiration_date": "2028-09-30"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Kevin Lopez\nIssued: 2025-09-05\nExpires: 2027-09-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Kevin Lopez",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-09-05",
+     "expiration_date": "2027-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Kevin Lopez\nCollection Date: 2026-09-05\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Kevin Lopez",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-09-05"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-008",
+  "problem": "bls_expired",
+  "start": "2027-03-11",
+  "end": "2027-06-10",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Marcus Garcia\nLic. #: RN616719\nIssue Date: February 07, 2024\nExp.: 07/09/2028\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Marcus Garcia",
+     "license_number": "RN616719",
+     "issuing_state": "MA",
+     "issue_date": "2024-02-07",
+     "expiration_date": "2028-07-09"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Marcus Garcia\nIssued: 2025-02-09\nExpires: 2027-01-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Marcus Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-02-09",
+     "expiration_date": "2027-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Marcus Garcia\nCollection Date: 2027-02-26\nResult: NEGATIVE\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Marcus Garcia",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-26"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-009",
+  "problem": "bls_expired",
+  "start": "2027-04-15",
+  "end": "2027-07-15",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Kevin Nguyen\nLicense No: RN766728\nIssued: 2024-04-30\nExpires: 2029-02-17",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Kevin Nguyen",
+     "license_number": "RN766728",
+     "issuing_state": "MA",
+     "issue_date": "2024-04-30",
+     "expiration_date": "2029-02-17"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Kevin Nguyen\nIssued: 2025-03-16\nExpires: 2027-03-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Kevin Nguyen",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-03-16",
+     "expiration_date": "2027-03-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nLicensee: Kevi??\nTest Date: Feb 14, 2027\nResult: NEGATIVE\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Kevin Nguyen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-14"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-010",
+  "problem": "none",
+  "start": "2027-03-15",
+  "end": "2027-06-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Omar Evans\nLicense No: RN674919\nIssued: 2025-05-16\nExpires: 2029-07-27",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Omar Evans",
+     "license_number": "RN674919",
+     "issuing_state": "MA",
+     "issue_date": "2025-05-16",
+     "expiration_date": "2029-07-27"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Omar Evans\nIssued: January 23, 2027\nExpiration Date: 01/??\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Omar Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2027-01-23",
+     "expiration_date": "2029-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Omar Evans\nTest Date: Mar 04, 2027\nResult: NEGATIVE\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Omar Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-03-04"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-011",
+  "problem": "none",
+  "start": "2027-01-06",
+  "end": "2027-04-07",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Nadia Quinn\nLicense No: RN561504\nIssued: 2024-11-22\nExpires: 2028-01-17",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Nadia Quinn",
+     "license_number": "RN561504",
+     "issuing_state": "MA",
+     "issue_date": "2024-11-22",
+     "expiration_date": "2028-01-17"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nPatient Name: Nadia Quinn\nIssued: 2026-12-03\nRecommended Renewal: 12/2028",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Nadia Quinn",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-12-03",
+     "expiration_date": "2028-12-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Nadia Quinn\nCollection Date: 2026-12-08\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Nadia Quinn",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-08"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-012",
+  "problem": "bls_expires_during",
+  "start": "2027-04-11",
+  "end": "2027-07-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Samuel Alvarez\nLicense No: RN166447\nIssued: 2023-09-12\nExpires: 2029-07-09",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Samuel Alvarez",
+     "license_number": "RN166447",
+     "issuing_state": "MA",
+     "issue_date": "2023-09-12",
+     "expiration_date": "2029-07-09"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: Samuel Alvarez\nIssued: 05/11/2025\nExp.: 05/31/2027\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Samuel Alvarez",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-05-11",
+     "expiration_date": "2027-05-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nLicensee: Samuel Alvarez\nCollection Date: 2027-01-27\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Samuel Alvarez",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-27"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-013",
+  "problem": "missing_tb",
+  "start": "2027-04-27",
+  "end": "2027-07-27",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Priya Ibrahim\nLicense Number: RN243921\nDate Issued: Aug 09, 2023\nValid Through: 2023-12-24\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Priya Ibrahim",
+     "license_number": "RN243921",
+     "issuing_state": "MA",
+     "issue_date": "2023-08-09",
+     "expiration_date": "2028-12-24"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Priya Ibrahim\nIssued: 2026-08-16\nExpires: 2028-08-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Priya Ibrahim",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-08-16",
+     "expiration_date": "2028-08-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-014",
+  "problem": "red_cross",
+  "start": "2027-03-11",
+  "end": "2027-06-10",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Hannah Kowalski\nLicense No: RN754234\nIssued: 2024-06-09\nExpires: 2028-01-20",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Hannah Kowalski",
+     "license_number": "RN754234",
+     "issuing_state": "MA",
+     "issue_date": "2024-06-09",
+     "expiration_date": "2028-01-20"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Red Cross\nName: Hannah Kowalski\nIssued: 2025-09-03\nExpires: 2027-09-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Hannah Kowalski",
+     "issuer": "American Red Cross",
+     "issue_date": "2025-09-03",
+     "expiration_date": "2027-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Hannah Kowalski\nCollection Date: 02/21/2027\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Hannah Kowalski",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-21"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-015",
+  "problem": "none",
+  "start": "2027-03-13",
+  "end": "2027-06-12",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Hannah Evans\nLicense No: RN639788\nIssued: 2023-05-01\nExpires: 2028-07-10",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Hannah Evans",
+     "license_number": "RN639788",
+     "issuing_state": "MA",
+     "issue_date": "2023-05-01",
+     "expiration_date": "2028-07-10"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: Hannah Evans\nlssued: 2026-03-14\nRecommended Renewal: 03/2028\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Hannah Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-03-14",
+     "expiration_date": "2028-03-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Hannah Evans\nCollection Date: 02/20/2027\nResult: NEGATIVE\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Hannah Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-20"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-016",
+  "problem": "bls_expires_during",
+  "start": "2027-03-25",
+  "end": "2027-06-24",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Sofia Jensen\nLicense Number: RN419821\nlssued: 02/27/2023\nExp.: 2029-01-09\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Sofia Jensen",
+     "license_number": "RN419821",
+     "issuing_state": "MA",
+     "issue_date": "2023-02-27",
+     "expiration_date": "2029-01-09"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Sofia Jensen\nIssued: 2025-04-24\nExpires: 2027-04-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Sofia Jensen",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-04-24",
+     "expiration_date": "2027-04-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Sofia Jensen\nCollection Date: 2027-02-06\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Sofia Jensen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-06"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-017",
+  "problem": "none",
+  "start": "2027-04-02",
+  "end": "2027-07-02",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Nadia Jensen\nLicense No: RN325633\nIssued: 2024-11-13\nExpires: 2029-07-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Nadia Jensen",
+     "license_number": "RN325633",
+     "issuing_state": "MA",
+     "issue_date": "2024-11-13",
+     "expiration_date": "2029-07-31"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Nadia Jensen\nIssued: 2026-03-18\nExpires: 2028-03-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Nadia Jensen",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-03-18",
+     "expiration_date": "2028-03-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Nadia Jensen\nCollection Date: 2027-02-26\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Nadia Jensen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-26"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-018",
+  "problem": "none",
+  "start": "2027-03-25",
+  "end": "2027-06-24",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Maria Chen\nLicense No: RN876878\nIssued: 2024-09-13\nExpires: 2027-12-06",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Maria Chen",
+     "license_number": "RN876878",
+     "issuing_state": "MA",
+     "issue_date": "2024-09-13",
+     "expiration_date": "2027-12-06"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Maria Chen\nIssued: 2025-12-09\nExpires: 2027-12-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Maria Chen",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-12-09",
+     "expiration_date": "2027-12-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Maria Chen\nCollection Date: 2027-02-23\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Maria Chen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-23"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-019",
+  "problem": "none",
+  "start": "2027-04-02",
+  "end": "2027-07-02",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Tomas Hughes\nLic. #: RN407294\nIssue Date: 11/??\nValid Through: 03/28/2023",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Hughes",
+     "license_number": "RN407294",
+     "issuing_state": "MA",
+     "issue_date": "2025-11-26",
+     "expiration_date": "2028-03-28"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Tomas Hughes\nIssued: November 18, 2025\nExpiration Date: 2027-11-30\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Hughes",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-11-18",
+     "expiration_date": "2027-11-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Tomas Hughes\nCollection Date: 2027-02-28\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Tomas Hughes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-28"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-020",
+  "problem": "tb_skin",
+  "start": "2027-04-11",
+  "end": "2027-07-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nPatient Name: Priya Morgan\nLic. #: RN441977\nIssued: 2023-05-30\nExpirati0n Date: 2029-07-22",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Priya Morgan",
+     "license_number": "RN441977",
+     "issuing_state": "MA",
+     "issue_date": "2023-05-30",
+     "expiration_date": "2029-07-22"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Priya Morgan\nDate Issued: Oct 10, 2026\nExpires: 18/31/2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Priya Morgan",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-10-10",
+     "expiration_date": "2028-10-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: Tuberculin Skin Test (Mantoux / PPD)\nLicensee: Priya Morgan\nTest Date: Feb 24, 2027\nResult: NEGATIVE (0 mm induration)\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Priya Morgan",
+     "tb_type": "skin",
+     "tb_result": "negative",
+     "test_date": "2027-02-24"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-021",
+  "problem": "wrong_state",
+  "start": "2027-01-13",
+  "end": "2027-04-14",
+  "documents": [
+   {
+    "text": "NEW YORK BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: James Garcia\nLicense No: RN728836\nIssued: 2025-02-11\nExpires: 2029-05-29",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "James Garcia",
+     "license_number": "RN728836",
+     "issuing_state": "NY",
+     "issue_date": "2025-02-11",
+     "expiration_date": "2029-05-29"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: James Garcia\nIssue Date: January 09, 2026\nExp.: January 31, 2028",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "James Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-01-09",
+     "expiration_date": "2028-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: James Garcia\nCollection Date: 2026-12-02\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "James Garcia",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-02"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-022",
+  "problem": "none",
+  "start": "2027-02-12",
+  "end": "2027-05-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Samuel Garcia\nLicense No: RN190024\nIssued: 2023-05-16\nExpires: 2028-12-12",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Samuel Garcia",
+     "license_number": "RN190024",
+     "issuing_state": "MA",
+     "issue_date": "2023-05-16",
+     "expiration_date": "2028-12-12"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Samuel Garcia\nIssued: 2026-12-27\nExpires: 2028-12-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Samuel Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-12-27",
+     "expiration_date": "2028-12-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Samuel Garcia\nCollection Date: 2026-12-27\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Samuel Garcia",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-27"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-023",
+  "problem": "none",
+  "start": "2027-05-01",
+  "end": "2027-07-31",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Hannah Garcia\nLic. #: RN320944\nIssue Date: 10/26/2025\nExp.: 2029-05-06\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Hannah Garcia",
+     "license_number": "RN320944",
+     "issuing_state": "MA",
+     "issue_date": "2025-10-26",
+     "expiration_date": "2029-05-06"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: Hann??\nIssue Date: Dec 30, 2026\nExp.: December 31, 2028",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Hannah Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-12-30",
+     "expiration_date": "2028-12-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Hannah Garcia\nCollection Date: 2027-04-03\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Hannah Garcia",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-04-03"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-024",
+  "problem": "missing_tb",
+  "start": "2027-02-20",
+  "end": "2027-05-22",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Tomas Ibrahim\nLicense No: RN168133\nIssued: 2023-11-04\nExpires: 2028-09-11",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Ibrahim",
+     "license_number": "RN168133",
+     "issuing_state": "MA",
+     "issue_date": "2023-11-04",
+     "expiration_date": "2028-09-11"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Tomas Ibrahim\nIssued: 2025-12-18\nExpires: 2027-12-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Ibrahim",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-12-18",
+     "expiration_date": "2027-12-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-025",
+  "problem": "bls_expired",
+  "start": "2027-01-10",
+  "end": "2027-04-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Elena Dubois\nLicense Number: RN975221\nIssued: May 01, 2024\nExpiration Date: 2028-04-26\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Elena Dubois",
+     "license_number": "RN975221",
+     "issuing_state": "MA",
+     "issue_date": "2024-05-01",
+     "expiration_date": "2028-04-26"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Elena Dubois\nIssued: 2024-12-11\nExpires: 2026-11-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Elena Dubois",
+     "issuer": "American Heart Association",
+     "issue_date": "2024-12-11",
+     "expiration_date": "2026-11-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Elena Dubois\nCollection Date: 2026-11-30\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Elena Dubois",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-11-30"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-026",
+  "problem": "none",
+  "start": "2027-01-10",
+  "end": "2027-04-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Tomas Patel\nLicense No: RN676830\nIssue Date: Mar 21, 2025\nExpiration Date: 2028-09-25\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Patel",
+     "license_number": "RN676830",
+     "issuing_state": "MA",
+     "issue_date": "2025-03-21",
+     "expiration_date": "2028-09-25"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Tomas Patel\nIssued: 2026-06-20\nExpires: 2028-06-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Patel",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-06-20",
+     "expiration_date": "2028-06-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Tomas Patel\nDate Collected: Nov 01, 2026\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Tomas Patel",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-11-01"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-027",
+  "problem": "wrong_state",
+  "start": "2027-02-13",
+  "end": "2027-05-15",
+  "documents": [
+   {
+    "text": "NEW YORK BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Samuel Chen\nLicense Number: RN350742\nIssued: December 17, 2023\nExpirati0n Date: 09/21/2027\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Samuel Chen",
+     "license_number": "RN350742",
+     "issuing_state": "NY",
+     "issue_date": "2023-12-17",
+     "expiration_date": "2027-09-21"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Samuel Chen\nIssued: 2026-04-25\nExpires: 2028-04-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Samuel Chen",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-04-25",
+     "expiration_date": "2028-04-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Samuel Chen\nCollection Date: 2027-01-09\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Samuel Chen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-09"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-028",
+  "problem": "none",
+  "start": "2027-01-08",
+  "end": "2027-04-09",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Maria Evans\nLicense No: RN545854\nIssued: 2023-04-10\nExpires: 2027-10-09",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Maria Evans",
+     "license_number": "RN545854",
+     "issuing_state": "MA",
+     "issue_date": "2023-04-10",
+     "expiration_date": "2027-10-09"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Maria Evans\nIssued: 2025-07-26\nExpires: 2027-07-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Maria Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-07-26",
+     "expiration_date": "2027-07-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Maria Evans\nCollection Date: 2026-12-29\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Maria Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-29"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-029",
+  "problem": "red_cross",
+  "start": "2027-04-14",
+  "end": "2027-07-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nPatient Name: Mei Hughes\nLicense No: RN214343\nIssued: 12/07/2824\nValid Through: 04/17/2029\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Mei Hughes",
+     "license_number": "RN214343",
+     "issuing_state": "MA",
+     "issue_date": "2024-12-07",
+     "expiration_date": "2029-04-17"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Red Cross\nName: Mei Hughes\nIssued: 2026-10-08\nExpires: 2028-10-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Mei Hughes",
+     "issuer": "American Red Cross",
+     "issue_date": "2026-10-08",
+     "expiration_date": "2028-10-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Mei Hughes\nCollection Date: 03/16/2827\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Mei Hughes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-03-16"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-030",
+  "problem": "red_cross",
+  "start": "2027-03-05",
+  "end": "2027-06-04",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Grace Hughes\nLicense No: RN651842\nIssued: 2024-10-06\nExpires: 2027-10-20",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Grace Hughes",
+     "license_number": "RN651842",
+     "issuing_state": "MA",
+     "issue_date": "2024-10-06",
+     "expiration_date": "2027-10-20"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Red Cross\nPatient Name: Grace Hughes\nIssued: July 23, 2825\nRecommended Renewal: 07/2027\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Grace Hughes",
+     "issuer": "American Red Cross",
+     "issue_date": "2025-07-23",
+     "expiration_date": "2027-07-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nPatient Name: Grace Hughes\nDate Collected: 2027-01-23\nResult: NEGATIVE\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Grace Hughes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-23"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-031",
+  "problem": "none",
+  "start": "2027-02-01",
+  "end": "2027-05-03",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nPatient Name: Marcus Okafor\nLicense No: RN377895\nDate Issued: 05/03/2024\nExpires: 05/05/2029\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Marcus Okafor",
+     "license_number": "RN377895",
+     "issuing_state": "MA",
+     "issue_date": "2024-05-03",
+     "expiration_date": "2029-05-05"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: Marcus Okafor\nDate Issued: Sep ??\nValid Through: 2028-09-30\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Marcus Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-09-13",
+     "expiration_date": "2028-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Marcus Okafor\nCollection Date: 2026-11-20\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Marcus Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-11-20"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-032",
+  "problem": "none",
+  "start": "2027-01-25",
+  "end": "2027-04-26",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Grace Okafor\nLicense No: RN214250\nIssued: 2025-12-16\nExpires: 2027-11-03",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Grace Okafor",
+     "license_number": "RN214250",
+     "issuing_state": "MA",
+     "issue_date": "2025-12-16",
+     "expiration_date": "2027-11-03"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Grace Okafor\nDate Issued: Oct 07, 2026\nExpiration Date: October 31, 2028\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Grace Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-10-07",
+     "expiration_date": "2028-10-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nPatient Name: Grace Okafor\nTest Date: Dec ??\nResult: NE??",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Grace Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-11"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-033",
+  "problem": "none",
+  "start": "2027-01-28",
+  "end": "2027-04-29",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: James Ibrahim\nLicense No: RN883587\nIssued: 2025-08-18\nExpires: 2028-05-20",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "James Ibrahim",
+     "license_number": "RN883587",
+     "issuing_state": "MA",
+     "issue_date": "2025-08-18",
+     "expiration_date": "2028-05-20"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nNam e: James Ibrahim\nIssue Date: Jan 16, 2026\nValid Through: January 31, 2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "James Ibrahim",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-01-16",
+     "expiration_date": "2028-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: James Ibrahim\nCollection Date: 2026-12-03\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "James Ibrahim",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-03"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-034",
+  "problem": "tb_old",
+  "start": "2027-05-02",
+  "end": "2027-08-01",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Andre Evans\nLicense No: RN620660\nIssued: 2025-03-19\nExpires: 2028-04-20",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Andre Evans",
+     "license_number": "RN620660",
+     "issuing_state": "MA",
+     "issue_date": "2025-03-19",
+     "expiration_date": "2028-04-20"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Andre Evans\nDate Issued: March 25, 2027\nExpires: Mar 31, 2029",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Andre Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2027-03-25",
+     "expiration_date": "2029-03-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Andre Evans\nCollection Date: 2026-07-19\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Andre Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-07-19"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-035",
+  "problem": "none",
+  "start": "2027-01-30",
+  "end": "2027-05-01",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Elena Chen\nLic. #: RN201106\nIssued: August 17, 2023\nValid Through: February 11, 2028\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Elena Chen",
+     "license_number": "RN201106",
+     "issuing_state": "MA",
+     "issue_date": "2023-08-17",
+     "expiration_date": "2028-02-11"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Elena Chen\nIssue Date: August 08, 2025\nRecommended Renewal: 08/2027\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Elena Chen",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-08-08",
+     "expiration_date": "2027-08-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Elena Chen\nCollection Date: 2026-11-24\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Elena Chen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-11-24"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-036",
+  "problem": "missing_tb",
+  "start": "2027-01-08",
+  "end": "2027-04-09",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Daniel Okafor\nLicense No: RN207303\nIssued: 11/25/2025\nExpiration Date: October 28, 2028",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Daniel Okafor",
+     "license_number": "RN207303",
+     "issuing_state": "MA",
+     "issue_date": "2025-11-25",
+     "expiration_date": "2028-10-28"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nHolder: Daniel Okafor\nIssued: 2025-08-10\nValid Through: 08/??\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Daniel Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-08-10",
+     "expiration_date": "2027-08-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-037",
+  "problem": "none",
+  "start": "2027-02-25",
+  "end": "2027-05-27",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Maria Kowalski\nLicense No: RN811269\nIssued: 2023-12-22\nExpires: 2027-12-01",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Maria Kowalski",
+     "license_number": "RN811269",
+     "issuing_state": "MA",
+     "issue_date": "2023-12-22",
+     "expiration_date": "2027-12-01"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Maria Kowalski\nIssued: 2026-07-21\nExpires: 2028-07-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Maria Kowalski",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-07-21",
+     "expiration_date": "2028-07-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Maria Kowalski\nCollection Date: 2027-01-07\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Maria Kowalski",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-07"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-038",
+  "problem": "tb_positive",
+  "start": "2027-01-10",
+  "end": "2027-04-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Tomas Nguyen\nLicense No: RN427535\nIssued: 2023-12-06\nExpires: 2027-08-16",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Nguyen",
+     "license_number": "RN427535",
+     "issuing_state": "MA",
+     "issue_date": "2023-12-06",
+     "expiration_date": "2027-08-16"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Tomas Nguyen\nIssued: Oct 13, 2025\nRecommended Renewal: 10/2027\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Nguyen",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-10-13",
+     "expiration_date": "2027-10-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Tomas Nguyen\nDate Collected: 2026-11-08\nResult: POSITIVE\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Tomas Nguyen",
+     "tb_type": "igra",
+     "tb_result": "positive",
+     "test_date": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-039",
+  "problem": "none",
+  "start": "2027-02-09",
+  "end": "2027-05-11",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Priya Lopez\nLicense No: RN269675\nIssued: 2023-02-03\nExpires: 2027-12-17",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Priya Lopez",
+     "license_number": "RN269675",
+     "issuing_state": "MA",
+     "issue_date": "2023-02-03",
+     "expiration_date": "2027-12-17"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Priya Lopez\nIssued: 2026-07-19\nExpires: 2028-07-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Priya Lopez",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-07-19",
+     "expiration_date": "2028-07-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Priya Lopez\nCollection Date: 2027-01-22\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Priya Lopez",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-22"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-040",
+  "problem": "missing_tb",
+  "start": "2027-04-21",
+  "end": "2027-07-21",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Tomas Evans\nLicense No: RN145610\nDate Issued: Jul 03, 2023\nExp.: 07/21/2829\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Evans",
+     "license_number": "RN145610",
+     "issuing_state": "MA",
+     "issue_date": "2023-07-03",
+     "expiration_date": "2029-07-21"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Tom??\nDate Issued: 2026-05-04\nRecommended Renewal: 05/2028\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Evans",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-05-04",
+     "expiration_date": "2028-05-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-041",
+  "problem": "none",
+  "start": "2027-03-15",
+  "end": "2027-06-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Victor Okafor\nLicense Number: RN990251\nlssued: May 22, 2024\nExp.: 05/19/2029",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Victor Okafor",
+     "license_number": "RN990251",
+     "issuing_state": "MA",
+     "issue_date": "2024-05-22",
+     "expiration_date": "2029-05-19"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Victor Okafor\nDate Issued: December 10, 2025\nExpires: 202??",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Victor Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-12-10",
+     "expiration_date": "2027-12-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Victor Okafor\nCollection Date: 2027-01-25\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Victor Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-25"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-042",
+  "problem": "red_cross",
+  "start": "2027-01-07",
+  "end": "2027-04-08",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Hannah Evans\nLic. #: RN998703\nlssued: July 21, 2025\nValid Through: December 07, 2027\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Hannah Evans",
+     "license_number": "RN998703",
+     "issuing_state": "MA",
+     "issue_date": "2025-07-21",
+     "expiration_date": "2027-12-07"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Red Cross\nName: Hannah Evans\nIssued: 2026-08-18\nExpires: 2028-08-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Hannah Evans",
+     "issuer": "American Red Cross",
+     "issue_date": "2026-08-18",
+     "expiration_date": "2028-08-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Hannah Evans\nCollection Date: 2026-12-04\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Hannah Evans",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-04"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-043",
+  "problem": "none",
+  "start": "2027-03-23",
+  "end": "2027-06-22",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nHolder: Sofia Ibrahim\nLicense Number: RN630586\nIssued: October 18, 2024\nValid Through: Nov 15, 2027",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Sofia Ibrahim",
+     "license_number": "RN630586",
+     "issuing_state": "MA",
+     "issue_date": "2024-10-18",
+     "expiration_date": "2027-11-15"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Sofia Ibrahim\nIssued: 04/01/2026\nExp.: March 31, 2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Sofia Ibrahim",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-04-01",
+     "expiration_date": "2028-03-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Sofia Ibrahim\nCollection Date: 2027-01-25\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Sofia Ibrahim",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-25"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-044",
+  "problem": "none",
+  "start": "2027-03-26",
+  "end": "2027-06-25",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Elena Jensen\nLicense No: RN714329\nIssued: 2024-05-20\nExpires: 2028-05-25",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Elena Jensen",
+     "license_number": "RN714329",
+     "issuing_state": "MA",
+     "issue_date": "2024-05-20",
+     "expiration_date": "2028-05-25"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Elena Jensen\nDate Issued: February 23, 2027\nExp1res: 82/28/2029\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Elena Jensen",
+     "issuer": "American Heart Association",
+     "issue_date": "2027-02-23",
+     "expiration_date": "2029-02-28"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Elena Jensen\nCollection Date: 2027-03-12\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Elena Jensen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-03-12"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-045",
+  "problem": "missing_tb",
+  "start": "2027-03-24",
+  "end": "2027-06-23",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Sofia Lopez\nLicense No: RN968715\nDate Issued: 06/21/2023\nExp.: October 24, 2027\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Sofia Lopez",
+     "license_number": "RN968715",
+     "issuing_state": "MA",
+     "issue_date": "2023-06-21",
+     "expiration_date": "2027-10-24"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Sofia Lopez\nIssued: 2026-09-13\nExpires: 2028-09-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Sofia Lopez",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-09-13",
+     "expiration_date": "2028-09-30"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-046",
+  "problem": "none",
+  "start": "2027-03-22",
+  "end": "2027-06-21",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Victor Okafor\nLicense No: RN642724\nIssued: 2023-05-13\nExpires: 2027-10-08",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Victor Okafor",
+     "license_number": "RN642724",
+     "issuing_state": "MA",
+     "issue_date": "2023-05-13",
+     "expiration_date": "2027-10-08"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nNam e: Victor Okafor\nlssued: 06/11/2026\nRecommended Renewal: 06??\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Victor Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-06-11",
+     "expiration_date": "2028-06-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Victor Okafor\nCollection Date: 2027-02-19\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Victor Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-19"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-047",
+  "problem": "none",
+  "start": "2027-02-12",
+  "end": "2027-05-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Kevin Quinn\nLicense No: RN166864\nIssued: 2024-05-04\nExpires: 2029-03-04",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Kevin Quinn",
+     "license_number": "RN166864",
+     "issuing_state": "MA",
+     "issue_date": "2024-05-04",
+     "expiration_date": "2029-03-04"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Kevin Quinn\nIssued: 2026-11-25\nExpires: 2028-11-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Kevin Quinn",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-11-25",
+     "expiration_date": "2028-11-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nPatient Name: Kevin Quinn\nCollection Date: 2026-12-03\nResult: NEGATIVE\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Kevin Quinn",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-03"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-048",
+  "problem": "tb_skin",
+  "start": "2027-03-26",
+  "end": "2027-06-25",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: James Ibrahim\nLicense No: RN680688\nIssued: 2023-09-10\nExpires: 2028-08-09",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "James Ibrahim",
+     "license_number": "RN680688",
+     "issuing_state": "MA",
+     "issue_date": "2023-09-10",
+     "expiration_date": "2028-08-09"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: James Ibrahim\nIssue Date: 09/07/2025\nExpires: 09/30/2027\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "James Ibrahim",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-09-07",
+     "expiration_date": "2027-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: Tuberculin Skin Test (Mantoux / PPD)\nPatient Name: James Ibrahim\nTest Date: 2027-02-11\nResult: NEGATIVE (0 mm induration)\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "James Ibrahim",
+     "tb_type": "skin",
+     "tb_result": "negative",
+     "test_date": "2027-02-11"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-049",
+  "problem": "none",
+  "start": "2027-02-23",
+  "end": "2027-05-25",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Tomas Garcia\nLicense No: RN752866\nDate Issued: 202??\nExpiration Date: 2027-10-14",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Garcia",
+     "license_number": "RN752866",
+     "issuing_state": "MA",
+     "issue_date": "2025-08-13",
+     "expiration_date": "2027-10-14"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Tomas Garcia\nIssued: 2026-08-02\nExpires: 2028-08-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Garcia",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-08-02",
+     "expiration_date": "2028-08-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Tomas Garcia\nCollection Date: 2027-01-26\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Tomas Garcia",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-26"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-050",
+  "problem": "none",
+  "start": "2027-04-28",
+  "end": "2027-07-28",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Sofia Reyes\nLic. #: RN796425\nIssued: November 09, 2025\nExpiration Date: July 23, 2023\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Sofia Reyes",
+     "license_number": "RN796425",
+     "issuing_state": "MA",
+     "issue_date": "2025-11-09",
+     "expiration_date": "2028-07-23"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Sof??\nDate Issued: 2026-03-01\nValid Through: Feb 29, 2028\nFax: (617) 555-0100",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Sofia Reyes",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-03-01",
+     "expiration_date": "2028-02-29"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Sofia Reyes\nCollection Date: 2027-04-05\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Sofia Reyes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-04-05"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-051",
+  "problem": "name_variant",
+  "start": "2027-01-25",
+  "end": "2027-04-26",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nPatient Name: Aisha Jensen\nLic. #: RN557239\nIssued: December 19, 2025\nExpiration Date: 06/03/2028\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Aisha Jensen",
+     "license_number": "RN557239",
+     "issuing_state": "MA",
+     "issue_date": "2025-12-19",
+     "expiration_date": "2028-06-03"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nPatient Name: Aisha Brooks\nDate Issued: 2025-07-08\nExpires: 2027-07-31\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Aisha Brooks",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-07-08",
+     "expiration_date": "2027-07-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nHolder: Aisha Jensen\nTest Date: 12/21/2026\nResult: NEGATIVE\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Aisha Jensen",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2026-12-21"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-052",
+  "problem": "none",
+  "start": "2027-03-21",
+  "end": "2027-06-20",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Priya Reyes\nLicense No: RN891125\nIssued: 2025-12-07\nExpires: 2029-03-24",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Priya Reyes",
+     "license_number": "RN891125",
+     "issuing_state": "MA",
+     "issue_date": "2025-12-07",
+     "expiration_date": "2029-03-24"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Priya Reyes\nIssued: 2026-02-28\nExpires: 2028-02-29",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Priya Reyes",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-02-28",
+     "expiration_date": "2028-02-29"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Priya Reyes\nCollection Date: 2027-01-29\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Priya Reyes",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-29"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-053",
+  "problem": "bls_expired",
+  "start": "2027-03-01",
+  "end": "2027-05-31",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Kevin Okafor\nLicense No: RN822533\nIssued: 2024-08-17\nExpires: 2028-08-24",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Kevin Okafor",
+     "license_number": "RN822533",
+     "issuing_state": "MA",
+     "issue_date": "2024-08-17",
+     "expiration_date": "2028-08-24"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nLicensee: Kevin Okafor\nIssued: January 30, 2025\nRecommended Renewal: 01/2027\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Kevin Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-01-30",
+     "expiration_date": "2027-01-31"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Kevin Okafor\nCollection Date: 02/03/2027\nResult: NEGATIVE\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Kevin Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-03"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-054",
+  "problem": "none",
+  "start": "2027-02-08",
+  "end": "2027-05-10",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Daniel Dubois\nLicense No: RN316472\nIssued: 2023-11-01\nExpires: 2027-09-08",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Daniel Dubois",
+     "license_number": "RN316472",
+     "issuing_state": "MA",
+     "issue_date": "2023-11-01",
+     "expiration_date": "2027-09-08"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Daniel Dubois\nIssued: 2025-09-21\nExpires: 2027-09-30",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Daniel Dubois",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-09-21",
+     "expiration_date": "2027-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Daniel Dubois\nCollection Date: 2027-01-25\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Daniel Dubois",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-25"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-055",
+  "problem": "missing_tb",
+  "start": "2027-01-06",
+  "end": "2027-04-07",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nPatient Name: Tomas Okafor\nLic. #: RN248701\nDate Issued: 06/24/2024\nExp.: Mar 29, 2028",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Tomas Okafor",
+     "license_number": "RN248701",
+     "issuing_state": "MA",
+     "issue_date": "2024-06-24",
+     "expiration_date": "2028-03-29"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Tomas Okafor\nIssued: 2025-10-19\nExpires: 2027-10-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Tomas Okafor",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-10-19",
+     "expiration_date": "2027-10-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-056",
+  "problem": "bls_expired",
+  "start": "2027-04-05",
+  "end": "2027-07-05",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Marcus Morgan\nLicense No: RN847252\nIssued: 2025-04-15\nExpires: 2029-02-27",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Marcus Morgan",
+     "license_number": "RN847252",
+     "issuing_state": "MA",
+     "issue_date": "2025-04-15",
+     "expiration_date": "2029-02-27"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nPatient Name: Marcus Morgan\nlssued: 03/06/2025\nExpiration Date: February 28, 2027\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Marcus Morgan",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-03-06",
+     "expiration_date": "2027-02-28"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Marcus Morgan\nCollection Date: 2027-01-31\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Marcus Morgan",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-01-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-057",
+  "problem": "name_variant",
+  "start": "2027-03-14",
+  "end": "2027-06-13",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Daniel Okafor\nLicense No: RN314939\nIssued: 2023-06-09\nExpires: 2029-07-15",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Daniel Okafor",
+     "license_number": "RN314939",
+     "issuing_state": "MA",
+     "issue_date": "2023-06-09",
+     "expiration_date": "2029-07-15"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Daniel Lopez\nDate Issued: 2025-09-06\nExpiration Date: 09/30/2027",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Daniel Lopez",
+     "issuer": "American Heart Association",
+     "issue_date": "2025-09-06",
+     "expiration_date": "2027-09-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nPatient Name: Daniel Okafor\nTest Date: March 02, 2027\nResult: NEGATIVE\n  ~~ scanned ~~",
+    "messy": true,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Daniel Okafor",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-03-02"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-058",
+  "problem": "missing_tb",
+  "start": "2027-04-16",
+  "end": "2027-07-16",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nLicensee: Nadia Hughes\nLic. #: RN511002\nDate Issued: 08/09/2023\nExp.: Mar 13, 2028\nPage 1 of 1",
+    "messy": true,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Nadia Hughes",
+     "license_number": "RN511002",
+     "issuing_state": "MA",
+     "issue_date": "2023-08-09",
+     "expiration_date": "2028-03-13"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Heart Association\nName: Nadia Hughes\nIssued: 2026-08-12\nExpires: 2028-08-31",
+    "messy": false,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Nadia Hughes",
+     "issuer": "American Heart Association",
+     "issue_date": "2026-08-12",
+     "expiration_date": "2028-08-31"
+    }
+   }
+  ]
+ },
+ {
+  "packet_id": "PKT-059",
+  "problem": "red_cross",
+  "start": "2027-04-14",
+  "end": "2027-07-14",
+  "documents": [
+   {
+    "text": "MASSACHUSETTS BOARD OF NURSING (SYNTHETIC)\nREGISTERED NURSE LICENSE\nName: Andre Lopez\nLicense No: RN991991\nIssued: 2024-11-24\nExpires: 2028-07-16",
+    "messy": false,
+    "truth": {
+     "doc_type": "rn_license",
+     "holder_name": "Andre Lopez",
+     "license_number": "RN991991",
+     "issuing_state": "MA",
+     "issue_date": "2024-11-24",
+     "expiration_date": "2028-07-16"
+    }
+   },
+   {
+    "text": "BASIC LIFE SUPPORT (BLS) PROVIDER CARD (SYNTHETIC)\nIssued by: American Red Cross\nPatient Name: Andre Lopez\nDate Issued: 2026-06-15\nValid Through: June 30, 2028\n*** COPY ***",
+    "messy": true,
+    "truth": {
+     "doc_type": "bls",
+     "holder_name": "Andre Lopez",
+     "issuer": "American Red Cross",
+     "issue_date": "2026-06-15",
+     "expiration_date": "2028-06-30"
+    }
+   },
+   {
+    "text": "TUBERCULOSIS SCREENING REPORT (SYNTHETIC)\nTest: QuantiFERON-TB Gold Plus (IGRA)\nName: Andre Lopez\nCollection Date: 2027-02-15\nResult: NEGATIVE",
+    "messy": false,
+    "truth": {
+     "doc_type": "tb_test",
+     "holder_name": "Andre Lopez",
+     "tb_type": "igra",
+     "tb_result": "negative",
+     "test_date": "2027-02-15"
+    }
+   }
+  ]
+ }
+]

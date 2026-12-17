@@ -1,0 +1,9 @@
+{
+  "name": "Boston General (example)",
+  "state": "MA",
+  "accepted_license_states": ["MA"],
+  "accepted_bls_issuers": ["American Heart Association", "American Red Cross"],
+  "tb_max_age_days": 365,
+  "tb_accepted_types": ["igra", "skin"],
+  "expiring_soon_days": 30
+}

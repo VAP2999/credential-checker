@@ -1,0 +1,9 @@
+{
+  "name": "Strict Hospital (example)",
+  "state": "MA",
+  "accepted_license_states": ["MA"],
+  "accepted_bls_issuers": ["American Heart Association"],
+  "tb_max_age_days": 90,
+  "tb_accepted_types": ["igra"],
+  "expiring_soon_days": 60
+}
