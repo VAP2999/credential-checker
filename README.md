@@ -1,5 +1,7 @@
 # Credential Packet Checker
 
+![Demo: credential packets checked against two facility profiles](demo.gif)
+
 Checks a travel nurse's credential packet (RN license, BLS card, TB test) against a facility's requirements and returns **ready**, **needs review** or **not ready**, with the reason for each issue. It also includes an eval harness that measures how often extraction is wrong *without saying so*, the failure that matters most in credentialing.
 
 All documents are **synthetic**. No real people, licenses or health records are used.
